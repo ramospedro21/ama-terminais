@@ -27,20 +27,25 @@ const open = ref(false)
         <!-- Links -->
         <ul class="flex items-center gap-8 px-8 text-sm font-medium text-blue-900 bg-white">
           <li>
-            <a href="#quem-somos" class="transition-colors duration-300 hover:text-blue-600">
+            <a href="/#quem-somos" class="transition-colors duration-300 hover:text-blue-600">
               Quem Somos
             </a>
           </li>
           <li>
-            <a href="#servicos" class="transition-colors duration-300 hover:text-blue-600">
+            <a href="/#servicos" class="transition-colors duration-300 hover:text-blue-600">
               Serviços
+            </a>
+          </li>
+          <li>
+            <a href="https://amatech.log.br/login" class="transition-colors duration-300 hover:text-blue-600 font-extrabold" target="_blank" rel="noopener noreferrer">
+              Portal do cliente
             </a>
           </li>
         </ul>
 
         <!-- CTA integrado -->
         <a
-          href="#contato"
+          href="/#contato"
           class="h-full flex items-center px-8
                  bg-[#000738] text-white
                  font-medium text-sm
@@ -71,7 +76,7 @@ const open = ref(false)
           <li>
             <a 
               @click="open=false" 
-              href="#quem-somos"
+              href="/#quem-somos"
               class="block transition-colors duration-300 hover:text-blue-600"
             >
               Quem Somos
@@ -80,7 +85,7 @@ const open = ref(false)
           <li>
             <a 
               @click="open=false" 
-              href="#servicos"
+              href="/#servicos"
               class="block transition-colors duration-300 hover:text-blue-600"
             >
               Serviços
@@ -89,7 +94,7 @@ const open = ref(false)
           <li>
             <a
                 @click="open=false"
-                href="#contato"
+                href="/#contato"
                 class="block bg-blue-900 text-white py-3 rounded-full text-center
                       transition-all duration-300 hover:bg-[#02085a] hover:shadow-lg"
             >

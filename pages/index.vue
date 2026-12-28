@@ -22,6 +22,7 @@ useSeoMeta({
   </main>
 
   <Footer />
+  <NoticeModal />
 </template>
 
 <style>

@@ -36,7 +36,7 @@
                   <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.11 4.18 2 2 0 0 1 4.09 2h3a2 2 0 0 1 2 1.72c.12.86.31 1.7.57 2.5a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.58-1.12a2 2 0 0 1 2.11-.45c.8.26 1.64.45 2.5.57A2 2 0 0 1 22 16.92z"/>
                 </svg>
               </span>
-              <a class="text-xl hover:underline transition-colors duration-300" href="tel:+5547988145980">(47) 9 8814-5980</a>
+              <a class="text-xl hover:underline transition-colors duration-300" href="tel:+5547988134941">Telefone (47) 3224-0831 | Whatsapp (47) 98817-3057</a>
             </li>
 
             <li class="flex items-start gap-5">
